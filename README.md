@@ -25,8 +25,10 @@ docker run -d -p 5000:5000 python-prometheus-app
 ## 📊 Prometheus Configuration
 
 To scrape this target, add the following to your prometheus.yml:
+```
 scrape_configs:
   - job_name: "Python-App"
     static_configs:
       - targets: ["<YOUR_EC2_IP>:5000"]
+```
 
